@@ -64,7 +64,7 @@ This dashboard provides a complete overview of overall business performance.
 
 ### Screenshot
 
-![Sales Dashboard](./screenshots/1.png)
+![Sales Dashboard](./Screenshots/1.png)
 
 ---
 
@@ -87,7 +87,7 @@ This dashboard focuses on customer behavior and product performance.
 
 ### Screenshot
 
-![Customer Dashboard](./screenshots/2.png)
+![Customer Dashboard](./Screenshots/2.png)
 
 ---
 
@@ -110,7 +110,7 @@ This dashboard analyzes sales trends across different time periods.
 
 ### Screenshot
 
-![Performance Dashboard](./screenshots/3.png)
+![Performance Dashboard](./Screenshots/3.png)
 
 ---
 
