@@ -198,4 +198,8 @@ The dashboard helps organizations monitor sales performance, understand customer
 - Data Analyst Intern
 - Aspiring Data Analyst & Software Engineer
 
+## 🔗 Project Overview Post
+
+LinkedIn Project Overview:  
+https://www.linkedin.com/posts/abhay-sharma3666_powerbi-dataanalysis-businessintelligence-ugcPost-7469298265365327872-dyvo/
 ---
